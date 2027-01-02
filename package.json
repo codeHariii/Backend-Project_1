@@ -20,6 +20,7 @@
   "homepage": "https://github.com/codeHariii/Backend-Project_1#readme",
   "dependencies": {
     "express": "^5.3.0",
-    "mongoose": "^9.14.2"
+    "mongoose": "^9.14.2",
+    "multer": "^2.5.0"
   }
 }
