@@ -12,6 +12,7 @@ app.post('/create-post', upload.single('image'), async (req, res)=>{
     console.log(req.file);
 
 const result = await uploadFile.uploadFile(req.file.buffer);
+console.log(result.url)
 
 })
 
