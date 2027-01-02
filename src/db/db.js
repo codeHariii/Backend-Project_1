@@ -1,12 +1,8 @@
-const mangoose = require('mongoose');
-
+const mongoose = require('mongoose');
 
 async function connectDB() {
+    await mongoose.connect(process.env.MONGODB_URL);
+    console.log('Database connected successfully');
+}
 
-        await mangoose.connect("mongodb+srv://sanu-db-user:TqegFnn35h9v3pAc@sanucluster1.udwwjne.mongodb.net/Projrct1")
-    
-
-        console.log('Database connected successfully'); 
-    }
-
-    module.exports = connectDB; 
+module.exports = connectDB;

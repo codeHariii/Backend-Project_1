@@ -1,3 +1,5 @@
+const dotenv = require('dotenv');
+dotenv.config();
 const appp = require('./src/app');
 
 const connectDB = require('./src/db/db');   
